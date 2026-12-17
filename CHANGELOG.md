@@ -1,3 +1,17 @@
+## 1.18.1
+
+Moves to OmnyShell 1.70.1, whose terminal UI now lives in the new
+[omnytui](https://pub.dev/packages/omnytui) package.
+
+### Changed
+
+- **The xterm.js driver behind `:ide` now extends omnytui's
+  `AnsiTerminalDriver` directly.** omnytui is a direct dependency. The `:ide`
+  screen renders exactly as before; `omnyshell_client_web.dart` still
+  re-exports the type for code that imports it from there.
+- **`:ide` picks up omnytui's small fixes:** a tab strip scrolled sideways no
+  longer draws outside its row, and key hints stay inside their bar.
+
 ## 1.18.0
 
 Moves to OmnyShell 1.63.3 (from 1.61.1). Browser sessions pick up the shared

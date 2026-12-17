@@ -3,7 +3,7 @@
 // ignore_for_file: prefer_initializing_formals
 import 'dart:convert';
 
-import 'package:omnyshell/omnyshell_client_web.dart' show AnsiTerminalDriver;
+import 'package:omnytui/omnytui.dart' show AnsiTerminalDriver;
 
 import 'terminal_view.dart';
 
