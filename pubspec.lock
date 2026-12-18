@@ -420,16 +420,18 @@ packages:
   omnyshell:
     dependency: "direct main"
     description:
-      path: "../omnyshell"
-      relative: true
-    source: path
+      name: omnyshell
+      sha256: e6c2a7822c4492a802923769dc5d40f649b2ca310cf280817fe358cf4742c44b
+      url: "https://pub.dev"
+    source: hosted
     version: "1.70.1"
   omnytui:
     dependency: "direct main"
     description:
-      path: "../omnytui"
-      relative: true
-    source: path
+      name: omnytui
+      sha256: "7f7fff6d5d15ac5345d9b68d4aeaad04a89e688be7e6d2726b028585018e53e3"
+      url: "https://pub.dev"
+    source: hosted
     version: "1.0.0"
   package_config:
     dependency: transitive
