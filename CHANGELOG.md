@@ -1,3 +1,13 @@
+## 1.18.2
+
+Moves to OmnyShell 1.72.0 (from 1.70.1) and omnytui 1.1.0 (from 1.0.0).
+Nothing changes in the browser: the releases in between change only the
+CLI and the Hub/Node servers.
+- OmnyShell 1.70.2: form suggestions in `omnyshell dashboard`.
+- OmnyShell 1.71.0 and 1.72.0: `hub.yaml` / `node.yaml` configuration
+  files, `omnyshell config` and `config generate`.
+- omnytui 1.1.0: suggested values in form text fields.
+
 ## 1.18.1
 
 Moves to OmnyShell 1.70.1, whose terminal UI now lives in the new
