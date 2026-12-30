@@ -9,8 +9,8 @@ Moves to OmnyShell 1.73.0 (from 1.72.0) and updates the other dependencies.
   the session with a message.
 - OmnyShell 1.73.0 on the node: a terminal resized while its session starts
   keeps the new size on macOS and Linux.
-- Dependencies: `web` ^1.1.2; dev: `build_runner` ^2.17.2,
-  `build_web_compilers` ^4.10.0, `image` ^4.15.1, `test` ^1.34.0.
+- Dev dependencies: `image` ^4.15.1, `test` ^1.34.0. Dart 3.12.2 is still
+  supported.
 
 ## 1.18.2
 
