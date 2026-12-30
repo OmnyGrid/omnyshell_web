@@ -1,3 +1,17 @@
+## 1.18.3
+
+Moves to OmnyShell 1.73.0 (from 1.72.0) and updates the other dependencies.
+
+- Browser sessions work as before, with Hubs and nodes of any version.
+  OmnyShell 1.73.0 compresses shell and command output between its nodes and
+  the CLI. The browser does not ask for that, so its output stays uncompressed.
+- Output that arrives compressed although the browser did not ask for it ends
+  the session with a message.
+- OmnyShell 1.73.0 on the node: a terminal resized while its session starts
+  keeps the new size on macOS and Linux.
+- Dev dependencies: `image` ^4.15.1, `test` ^1.34.0. Dart 3.12.2 is still
+  supported.
+
 ## 1.18.2
 
 Moves to OmnyShell 1.72.0 (from 1.70.1) and omnytui 1.1.0 (from 1.0.0).
